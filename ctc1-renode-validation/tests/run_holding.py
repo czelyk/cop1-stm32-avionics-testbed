@@ -15,14 +15,14 @@ GPIOD_ODR = 0x40020C14
 PD12 = 1 << 12
 
 
-def exchange(target, op, kinds, data=b""):
+def exchange(target, op, kinds, data=b"", *, renode_steps=30):
     seq = target.send(op, data)
     records = []
     if isinstance(target, Board):
         deadline = time.monotonic() + 5
         records = [target.receive(deadline) for _ in kinds]
     else:
-        for _ in range(30):
+        for _ in range(renode_steps):
             records.extend(target.run(1_000))
             if len(records) >= len(kinds):
                 break

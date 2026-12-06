@@ -71,7 +71,11 @@ def demands(seed):
     return sorted(output, key=lambda item: (item['t_us'], item['index']))
 
 def run_case(renode, peer, case, folder):
-    state, reset_records = renode.request(0, bytes([case['capacity'], 255, 1]) + struct.pack('>H', case['feedback_ms']))
+    automatic = case.get("automatic_mode", 1)
+    state, reset_records = renode.request(
+        0, bytes([case["capacity"], 255, automatic]) + struct.pack(">H", case["feedback_ms"])
+    )
+    assert state[20] == automatic
     assert state[1] == 255 and state[3] == 0 and state[4] == 1
     assert state[13] == state[14] == state[18] == 0
     if "service_hold_ticks" in case:
