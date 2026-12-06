@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2376,
-      "sha256": "71fff584d9c24aba9b9aa16a0ea74329de214b0d2a798e852fc870c7f3a691f0"
+      "bytes": 2845,
+      "sha256": "894bb5460cc50f1b2cb7255e3bb7a8f0e52fda163dd89d68cb0e943a073859b9"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -35,6 +35,21 @@
       "path": "dependencies.lock.json",
       "bytes": 1456,
       "sha256": "1c79fd923e1838b2bf952a8129fe1c71932e66c1b4ea1b19343891066169c47a"
+    },
+    {
+      "path": "docs/CAPACITY-PAIR.md",
+      "bytes": 3057,
+      "sha256": "bb167ea255d83abd3fe5b2835d3ab6c30a0b259914d3f7abb18888be31c389ad"
+    },
+    {
+      "path": "docs/CAPACITY-SERVICE-SCREEN.md",
+      "bytes": 4985,
+      "sha256": "68b488f5551105ecc29f676fdce12358d407ce47fd5388b78626b7c2225bc359"
+    },
+    {
+      "path": "docs/DISPATCH-CAPACITY.md",
+      "bytes": 5712,
+      "sha256": "afd492c8916d2f49ba5c525c6a463dabc7a249298ab0f22feb7d17d3127ff3e5"
     },
     {
       "path": "docs/HOLDING-PILOT.md",
@@ -55,6 +70,46 @@
       "path": "docs/original-results.md",
       "bytes": 8963,
       "sha256": "af63c89a9327725a477585eb5d298767060941045a315704f98ded31c4eb18da"
+    },
+    {
+      "path": "evidence/capacity-pair/one-first.json",
+      "bytes": 30550,
+      "sha256": "a8731d3e023e80411f2c32f07615a7bec59f91b526ca3250c93cb14085c47291"
+    },
+    {
+      "path": "evidence/capacity-pair/two-first.json",
+      "bytes": 30550,
+      "sha256": "31d2318059114324fa1f1f9a3aaa8cfc60146293fb56a4a06c1bdfbf593aa147"
+    },
+    {
+      "path": "evidence/capacity-service/one-first.json",
+      "bytes": 70185,
+      "sha256": "3c8a9ee155f9faceaba940784e859760a8210ff018c614f32b5374f89c0cabb7"
+    },
+    {
+      "path": "evidence/capacity-service/raw-runs.zip",
+      "bytes": 57517,
+      "sha256": "e5cb10b88107db4e89975d94d7709eb182b340a0764745fd2be87bc55b7d7543"
+    },
+    {
+      "path": "evidence/capacity-service/two-first.json",
+      "bytes": 70185,
+      "sha256": "9238f9ac7044726ed40022019d8d1586343d15c8538b1abc3443e92986e53b6e"
+    },
+    {
+      "path": "evidence/dispatch-capacity/one-first.json",
+      "bytes": 64616,
+      "sha256": "77399c706954fa8d57e7d40b714d535aa57c6358aa545931a38e69f7e9cce7fa"
+    },
+    {
+      "path": "evidence/dispatch-capacity/raw-runs.zip",
+      "bytes": 45855,
+      "sha256": "8d72a1bc330eb0363528a805ce4f99340b68ced0bb574c1e6f7feefb50f83828"
+    },
+    {
+      "path": "evidence/dispatch-capacity/two-first.json",
+      "bytes": 64615,
+      "sha256": "e4b37d9e35a79bc106f0b355d16505e4b8ba16cf182d330c51184c6c82064ab2"
     },
     {
       "path": "evidence/holding-pilot/board-build.json",
@@ -458,13 +513,13 @@
     },
     {
       "path": "src/build_firmware.py",
-      "bytes": 1609,
-      "sha256": "6d17387fcfcadffdc22a24fc9d485c51d67c2bd80d1e1942ad333da8fd72ff29"
+      "bytes": 1725,
+      "sha256": "633e5e5a915a7697b6cafa05a0b70ddb91ecfd9d8f8a2c729af46d4a27ab7fe0"
     },
     {
       "path": "src/coupled_renode.py",
-      "bytes": 13330,
-      "sha256": "79583f4c859eca925a32abc898cd7a687b3712b92a8a4eadd3b188a752b93324"
+      "bytes": 13744,
+      "sha256": "32e3cc58ac585104afcfa1a6446caa8c49171aa7aac1e8eeb5a3d71d6bc03093"
     },
     {
       "path": "src/pool_adapter.c",
@@ -513,8 +568,8 @@
     },
     {
       "path": "src/stm32_firmware.c",
-      "bytes": 12669,
-      "sha256": "ebba3c2b7ee3bcef3625e284dd20e620c7f76c905ab297042c1b8f589ab888f0"
+      "bytes": 13444,
+      "sha256": "28850e2f966371ba56d767581ff6eb0a29873fe270adacac94fdee60760cd51e"
     },
     {
       "path": "src/stm32_profile.repl",
@@ -537,14 +592,24 @@
       "sha256": "e1b99da5f6369dec934d4cc46e189668c890425f01da212d58e47ec9402e2f60"
     },
     {
+      "path": "tests/measure_dispatch.py",
+      "bytes": 3432,
+      "sha256": "f91cf761cd96f1dd8fde0515093b44fef9811c446ece0140f68ce8d4a4c1af11"
+    },
+    {
       "path": "tests/run.py",
       "bytes": 4078,
       "sha256": "7466f978290a9750ad51aac96a0da0f8536a74ad6ca8d12617ded16c8d5f246a"
     },
     {
+      "path": "tests/run_capacity_pair.py",
+      "bytes": 4122,
+      "sha256": "2cfc83adce495fcdf2e30598e027a1677d2e35625c09a7a24f80fbab412a739b"
+    },
+    {
       "path": "tests/run_holding.py",
-      "bytes": 10248,
-      "sha256": "8e4016823ecf19a2cd89a4b14aa8c2baba3752432fc696e43d8361661ee5a3f0"
+      "bytes": 10278,
+      "sha256": "53e9883a2054b361f5cc5ff9e757af170747431d40524cd2d6d4dfd383fead3e"
     },
     {
       "path": "tests/run_timing.py",
@@ -555,6 +620,11 @@
       "path": "tests/screen_holding_sensitivity.py",
       "bytes": 4903,
       "sha256": "e05f8a62f4a3f3f241597e5c117c3b11ca2f09fa05a0de86ed5fd9233bd57164"
+    },
+    {
+      "path": "tests/summarize_capacity_pair.py",
+      "bytes": 7562,
+      "sha256": "1b17bcdda6b7e3b20315d47a981e489296b866aad87aa6ea2a9ea1a54ddd1426"
     },
     {
       "path": "tests/test_holding_capture.py",

@@ -1,0 +1,2186 @@
+{
+  "elf_sha256": "3e9c1be7248363f00cab64da935b280b373f02b26ddcd52b465c96be51f7a0fe",
+  "run_id": "20261206T055907Z_capacity_dispatch_4b3d39",
+  "calibration": {
+    "physical_measurements": false,
+    "clock_mips": 100,
+    "calibration": [
+      {
+        "mode": 1,
+        "packet_lengths": [
+          14
+        ],
+        "fdu_bytes": 14,
+        "command_count": 1,
+        "sequence": 255,
+        "start_instructions": 23728,
+        "release_instructions": 29291,
+        "start_virtual_us": "17797.5",
+        "release_virtual_us": "17853.13",
+        "owned_instructions": 5563,
+        "owned_virtual_us": 55.63
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          64
+        ],
+        "fdu_bytes": 64,
+        "command_count": 1,
+        "sequence": 0,
+        "start_instructions": 49456,
+        "release_instructions": 55219,
+        "start_virtual_us": "33493.65",
+        "release_virtual_us": "33551.28",
+        "owned_instructions": 5763,
+        "owned_virtual_us": 57.63
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          128
+        ],
+        "fdu_bytes": 128,
+        "command_count": 1,
+        "sequence": 1,
+        "start_instructions": 84264,
+        "release_instructions": 90283,
+        "start_virtual_us": "60624.72",
+        "release_virtual_us": "60684.91",
+        "owned_instructions": 6019,
+        "owned_virtual_us": 60.19
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          256
+        ],
+        "fdu_bytes": 256,
+        "command_count": 1,
+        "sequence": 2,
+        "start_instructions": 136268,
+        "release_instructions": 142799,
+        "start_virtual_us": "109886.86",
+        "release_virtual_us": "109952.17",
+        "owned_instructions": 6531,
+        "owned_virtual_us": 65.31
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "fdu_bytes": 256,
+        "command_count": 4,
+        "sequence": 3,
+        "start_instructions": 191728,
+        "release_instructions": 198355,
+        "start_virtual_us": "158886.86",
+        "release_virtual_us": "158953.13",
+        "owned_instructions": 6627,
+        "owned_virtual_us": 66.27
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "fdu_bytes": 252,
+        "command_count": 18,
+        "sequence": 4,
+        "start_instructions": 247236,
+        "release_instructions": 254295,
+        "start_virtual_us": "207191.17",
+        "release_virtual_us": "207261.76",
+        "owned_instructions": 7059,
+        "owned_virtual_us": 70.59
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          14
+        ],
+        "fdu_bytes": 14,
+        "command_count": 1,
+        "sequence": 255,
+        "start_instructions": 281742,
+        "release_instructions": 285929,
+        "start_virtual_us": "217797.5",
+        "release_virtual_us": "217839.37",
+        "owned_instructions": 4187,
+        "owned_virtual_us": 41.87
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          64
+        ],
+        "fdu_bytes": 64,
+        "command_count": 1,
+        "sequence": 0,
+        "start_instructions": 307436,
+        "release_instructions": 311823,
+        "start_virtual_us": "233493.65",
+        "release_virtual_us": "233537.52",
+        "owned_instructions": 4387,
+        "owned_virtual_us": 43.87
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          128
+        ],
+        "fdu_bytes": 128,
+        "command_count": 1,
+        "sequence": 1,
+        "start_instructions": 342244,
+        "release_instructions": 346887,
+        "start_virtual_us": "261624.72",
+        "release_virtual_us": "261671.15",
+        "owned_instructions": 4643,
+        "owned_virtual_us": 46.43
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          256
+        ],
+        "fdu_bytes": 256,
+        "command_count": 1,
+        "sequence": 2,
+        "start_instructions": 394248,
+        "release_instructions": 399403,
+        "start_virtual_us": "311886.86",
+        "release_virtual_us": "311938.41",
+        "owned_instructions": 5155,
+        "owned_virtual_us": 51.55
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "fdu_bytes": 256,
+        "command_count": 4,
+        "sequence": 3,
+        "start_instructions": 449783,
+        "release_instructions": 455034,
+        "start_virtual_us": "362886.86",
+        "release_virtual_us": "362939.37",
+        "owned_instructions": 5251,
+        "owned_virtual_us": 52.51
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "fdu_bytes": 252,
+        "command_count": 18,
+        "sequence": 4,
+        "start_instructions": 505390,
+        "release_instructions": 511073,
+        "start_virtual_us": "413191.17",
+        "release_virtual_us": "413248",
+        "owned_instructions": 5683,
+        "owned_virtual_us": 56.83
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          14
+        ],
+        "fdu_bytes": 14,
+        "command_count": 1,
+        "sequence": 255,
+        "start_instructions": 539954,
+        "release_instructions": 544141,
+        "start_virtual_us": "424797.5",
+        "release_virtual_us": "424839.37",
+        "owned_instructions": 4187,
+        "owned_virtual_us": 41.87
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          64
+        ],
+        "fdu_bytes": 64,
+        "command_count": 1,
+        "sequence": 0,
+        "start_instructions": 565711,
+        "release_instructions": 570098,
+        "start_virtual_us": "441493.65",
+        "release_virtual_us": "441537.52",
+        "owned_instructions": 4387,
+        "owned_virtual_us": 43.87
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          128
+        ],
+        "fdu_bytes": 128,
+        "command_count": 1,
+        "sequence": 1,
+        "start_instructions": 600548,
+        "release_instructions": 605191,
+        "start_virtual_us": "469624.72",
+        "release_virtual_us": "469671.15",
+        "owned_instructions": 4643,
+        "owned_virtual_us": 46.43
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          256
+        ],
+        "fdu_bytes": 256,
+        "command_count": 1,
+        "sequence": 2,
+        "start_instructions": 652581,
+        "release_instructions": 657736,
+        "start_virtual_us": "519886.86",
+        "release_virtual_us": "519938.41",
+        "owned_instructions": 5155,
+        "owned_virtual_us": 51.55
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "fdu_bytes": 256,
+        "command_count": 4,
+        "sequence": 3,
+        "start_instructions": 708087,
+        "release_instructions": 713338,
+        "start_virtual_us": "570886.86",
+        "release_virtual_us": "570939.37",
+        "owned_instructions": 5251,
+        "owned_virtual_us": 52.51
+      },
+      {
+        "mode": 2,
+        "packet_lengths": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "fdu_bytes": 252,
+        "command_count": 18,
+        "sequence": 4,
+        "start_instructions": 763630,
+        "release_instructions": 769313,
+        "start_virtual_us": "620191.17",
+        "release_virtual_us": "620248",
+        "owned_instructions": 5683,
+        "owned_virtual_us": 56.83
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          14
+        ],
+        "fdu_bytes": 14,
+        "command_count": 1,
+        "sequence": 255,
+        "start_instructions": 798376,
+        "release_instructions": 803939,
+        "start_virtual_us": "632797.5",
+        "release_virtual_us": "632853.13",
+        "owned_instructions": 5563,
+        "owned_virtual_us": 55.63
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          64
+        ],
+        "fdu_bytes": 64,
+        "command_count": 1,
+        "sequence": 0,
+        "start_instructions": 824138,
+        "release_instructions": 829901,
+        "start_virtual_us": "649493.65",
+        "release_virtual_us": "649551.28",
+        "owned_instructions": 5763,
+        "owned_virtual_us": 57.63
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          128
+        ],
+        "fdu_bytes": 128,
+        "command_count": 1,
+        "sequence": 1,
+        "start_instructions": 859026,
+        "release_instructions": 865045,
+        "start_virtual_us": "678624.72",
+        "release_virtual_us": "678684.91",
+        "owned_instructions": 6019,
+        "owned_virtual_us": 60.19
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          256
+        ],
+        "fdu_bytes": 256,
+        "command_count": 1,
+        "sequence": 2,
+        "start_instructions": 911064,
+        "release_instructions": 917595,
+        "start_virtual_us": "728886.86",
+        "release_virtual_us": "728952.17",
+        "owned_instructions": 6531,
+        "owned_virtual_us": 65.31
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "fdu_bytes": 256,
+        "command_count": 4,
+        "sequence": 3,
+        "start_instructions": 966570,
+        "release_instructions": 973197,
+        "start_virtual_us": "778886.86",
+        "release_virtual_us": "778953.13",
+        "owned_instructions": 6627,
+        "owned_virtual_us": 66.27
+      },
+      {
+        "mode": 1,
+        "packet_lengths": [
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14
+        ],
+        "fdu_bytes": 252,
+        "command_count": 18,
+        "sequence": 4,
+        "start_instructions": 1022119,
+        "release_instructions": 1029178,
+        "start_virtual_us": "828191.17",
+        "release_virtual_us": "828261.76",
+        "owned_instructions": 7059,
+        "owned_virtual_us": 70.59
+      }
+    ]
+  },
+  "comparisons": {
+    "inline": {
+      "runs": [
+        {
+          "capacity": 1,
+          "events": [
+            {
+              "t": 8768,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 0 \u00b7 FARM 14"
+            },
+            {
+              "t": 8768,
+              "kind": "commit",
+              "detail": "Komut 9"
+            },
+            {
+              "t": 59082,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 1 \u00b7 FARM 256"
+            },
+            {
+              "t": 59082,
+              "kind": "commit",
+              "detail": "Komut 4"
+            },
+            {
+              "t": 61322,
+              "kind": "clcw",
+              "detail": "N(R) 1 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 69479,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 2 \u00b7 FARM 64"
+            },
+            {
+              "t": 69479,
+              "kind": "commit",
+              "detail": "Komut 0"
+            },
+            {
+              "t": 71719,
+              "kind": "clcw",
+              "detail": "N(R) 2 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 116793,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 3 \u00b7 FARM 256"
+            },
+            {
+              "t": 116793,
+              "kind": "commit",
+              "detail": "Komut 7"
+            },
+            {
+              "t": 119033,
+              "kind": "clcw",
+              "detail": "N(R) 3 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 167190,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 4 \u00b7 FARM 256"
+            },
+            {
+              "t": 167190,
+              "kind": "commit",
+              "detail": "Komut 10"
+            },
+            {
+              "t": 169430,
+              "kind": "clcw",
+              "detail": "N(R) 4 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 187587,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 5 \u00b7 FARM 128"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 2"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 11"
+            },
+            {
+              "t": 194827,
+              "kind": "clcw",
+              "detail": "N(R) 5 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 234827,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 6 \u00b7 FARM 256"
+            },
+            {
+              "t": 234827,
+              "kind": "commit",
+              "detail": "Komut 6"
+            },
+            {
+              "t": 237067,
+              "kind": "clcw",
+              "detail": "N(R) 6 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 285393,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 7 \u00b7 FARM 256"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 1"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 3"
+            },
+            {
+              "t": 287633,
+              "kind": "clcw",
+              "detail": "N(R) 7 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 330540,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 8 \u00b7 FARM 256"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 5"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 8"
+            },
+            {
+              "t": 332780,
+              "kind": "clcw",
+              "detail": "N(R) 8 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 375937,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 9 \u00b7 FARM 256"
+            },
+            {
+              "t": 375937,
+              "kind": "commit",
+              "detail": "Komut 15"
+            },
+            {
+              "t": 383177,
+              "kind": "clcw",
+              "detail": "N(R) 9 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 387771,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 10 \u00b7 FARM 64"
+            },
+            {
+              "t": 387771,
+              "kind": "commit",
+              "detail": "Komut 21"
+            },
+            {
+              "t": 390011,
+              "kind": "clcw",
+              "detail": "N(R) 10 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 434168,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 11 \u00b7 FARM 248"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 18"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 14"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 16"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 12"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 17"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 23"
+            },
+            {
+              "t": 441408,
+              "kind": "clcw",
+              "detail": "N(R) 11 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 481408,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 12 \u00b7 FARM 256"
+            },
+            {
+              "t": 481408,
+              "kind": "commit",
+              "detail": "Komut 13"
+            },
+            {
+              "t": 488648,
+              "kind": "clcw",
+              "detail": "N(R) 12 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 508648,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 13 \u00b7 FARM 142"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 20"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 22"
+            },
+            {
+              "t": 515888,
+              "kind": "clcw",
+              "detail": "N(R) 13 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 535888,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 14 \u00b7 FARM 128"
+            },
+            {
+              "t": 535888,
+              "kind": "commit",
+              "detail": "Komut 19"
+            },
+            {
+              "t": 538128,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 635368,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            }
+          ],
+          "peak": 1,
+          "configured_hold_ticks": 0,
+          "blocked_full_count": 0,
+          "first_blocked_full": null,
+          "admission_results": [
+            {
+              "sequence": 255,
+              "ingress_us": 611,
+              "frame_sha256": "afde3d2ab98e803e23f51ee908209b0d3e8b5101e895c1768db26a4564202ccd",
+              "collected_us": 8768,
+              "farm_result": 14,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 0,
+              "ingress_us": 8768,
+              "frame_sha256": "f4af108edc723469148457821f5b82e5458926ea26df11d5c579773211096eda",
+              "collected_us": 59082,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 1,
+              "ingress_us": 10925,
+              "frame_sha256": "9203be67108fa146d908a1222fd505d2f771b5aa1f96358fa7623220a1926269",
+              "collected_us": 69479,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 2,
+              "ingress_us": 19082,
+              "frame_sha256": "d5bef90d02d2e398f282e62c7d83a0f6e2e6fe519e21493339f74001d7b0bd79",
+              "collected_us": 116793,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 3,
+              "ingress_us": 69479,
+              "frame_sha256": "5f33ef50cf457e06cd6a3d06c35ec7b27bc89b1c6ddc66089be3aaf72ef25751",
+              "collected_us": 167190,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 4,
+              "ingress_us": 73636,
+              "frame_sha256": "ab75e8a4e2dc64a5612d02dfc3353fa2bd8de84db551a852a17333ca45dbc185",
+              "collected_us": 187587,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 5,
+              "ingress_us": 81793,
+              "frame_sha256": "16eef67d957dcbb20cbe621fbf54d54613800f2998003a1556b7d807f584bdf1",
+              "collected_us": 234827,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 6,
+              "ingress_us": 127190,
+              "frame_sha256": "ca262cac037000dc9ea3437cc0017d8edd2574e64d276f02b5b0016c48b57bb2",
+              "collected_us": 285393,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 7,
+              "ingress_us": 177587,
+              "frame_sha256": "ddc127d3cbb82bbfab8c62b2586cbc9802409ccdc43740fad60f19530133e4ed",
+              "collected_us": 330540,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 8,
+              "ingress_us": 258236,
+              "frame_sha256": "1517a16c1bc871a4a78c01629faae483f41e490bf4a978ad98d03db3e409fdd3",
+              "collected_us": 375937,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 9,
+              "ingress_us": 260393,
+              "frame_sha256": "45cc845250e43fa766b9bda14adaf6226642648632b7f5e794758f6df9c25648",
+              "collected_us": 387771,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 10,
+              "ingress_us": 295540,
+              "frame_sha256": "1999e3fbf9a4378a113fe2da6a972e1a8e7e7be56bac67344317538d0afd4a36",
+              "collected_us": 434168,
+              "farm_result": 248,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 11,
+              "ingress_us": 340937,
+              "frame_sha256": "d7be1a3b6170a68631d300c8c4a487fff68f61fa477144b862a750162b16d751",
+              "collected_us": 481408,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 12,
+              "ingress_us": 387771,
+              "frame_sha256": "8afe5e145c925dc82806e49c98c401fd4e62c798e54ad5f32be73a91342fb0ab",
+              "collected_us": 508648,
+              "farm_result": 142,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 13,
+              "ingress_us": 394168,
+              "frame_sha256": "0cc75cd813629542739da001de72dcc9727be8ca4c1d1cdb70ef7a057c7fba41",
+              "collected_us": 535888,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            }
+          ],
+          "summary_sha256": "82df28340797ddb7d9d6345b4d34c3ddcfa32a37f23fd0d685638c1f1f19dcf7",
+          "trace_sha256": "43ca6001b3f719394d36c7748af634bd9a6a43b9ef76f9a3c6fa77efd7972ffa",
+          "p95_source_to_sink_virtual_us": 378958,
+          "max_source_to_sink_virtual_us": 380476,
+          "sink": 24,
+          "frames": 15,
+          "retries": 0,
+          "clcw_wait": 0,
+          "clcw_retry": 0,
+          "elapsed_us": 635368,
+          "time_quantum_bound_us": 5000,
+          "min_host_ingress_gap_virtual_us": 2157
+        },
+        {
+          "capacity": 2,
+          "events": [
+            {
+              "t": 8768,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 0 \u00b7 FARM 14"
+            },
+            {
+              "t": 8768,
+              "kind": "commit",
+              "detail": "Komut 9"
+            },
+            {
+              "t": 59082,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 1 \u00b7 FARM 256"
+            },
+            {
+              "t": 59082,
+              "kind": "commit",
+              "detail": "Komut 4"
+            },
+            {
+              "t": 61322,
+              "kind": "clcw",
+              "detail": "N(R) 1 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 69479,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 2 \u00b7 FARM 64"
+            },
+            {
+              "t": 69479,
+              "kind": "commit",
+              "detail": "Komut 0"
+            },
+            {
+              "t": 71719,
+              "kind": "clcw",
+              "detail": "N(R) 2 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 116793,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 3 \u00b7 FARM 256"
+            },
+            {
+              "t": 116793,
+              "kind": "commit",
+              "detail": "Komut 7"
+            },
+            {
+              "t": 124033,
+              "kind": "clcw",
+              "detail": "N(R) 3 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 167190,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 4 \u00b7 FARM 256"
+            },
+            {
+              "t": 167190,
+              "kind": "commit",
+              "detail": "Komut 10"
+            },
+            {
+              "t": 169430,
+              "kind": "clcw",
+              "detail": "N(R) 4 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 187587,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 5 \u00b7 FARM 128"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 2"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 11"
+            },
+            {
+              "t": 189827,
+              "kind": "clcw",
+              "detail": "N(R) 5 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 234827,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 6 \u00b7 FARM 256"
+            },
+            {
+              "t": 234827,
+              "kind": "commit",
+              "detail": "Komut 6"
+            },
+            {
+              "t": 242067,
+              "kind": "clcw",
+              "detail": "N(R) 6 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 285393,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 7 \u00b7 FARM 256"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 1"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 3"
+            },
+            {
+              "t": 287633,
+              "kind": "clcw",
+              "detail": "N(R) 7 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 330540,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 8 \u00b7 FARM 256"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 5"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 8"
+            },
+            {
+              "t": 332780,
+              "kind": "clcw",
+              "detail": "N(R) 8 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 375937,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 9 \u00b7 FARM 256"
+            },
+            {
+              "t": 375937,
+              "kind": "commit",
+              "detail": "Komut 15"
+            },
+            {
+              "t": 378177,
+              "kind": "clcw",
+              "detail": "N(R) 9 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 387771,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 10 \u00b7 FARM 64"
+            },
+            {
+              "t": 387771,
+              "kind": "commit",
+              "detail": "Komut 21"
+            },
+            {
+              "t": 390011,
+              "kind": "clcw",
+              "detail": "N(R) 10 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 434168,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 11 \u00b7 FARM 248"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 18"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 14"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 16"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 12"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 17"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 23"
+            },
+            {
+              "t": 436408,
+              "kind": "clcw",
+              "detail": "N(R) 11 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 481408,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 12 \u00b7 FARM 256"
+            },
+            {
+              "t": 481408,
+              "kind": "commit",
+              "detail": "Komut 13"
+            },
+            {
+              "t": 483648,
+              "kind": "clcw",
+              "detail": "N(R) 12 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 508648,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 13 \u00b7 FARM 142"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 20"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 22"
+            },
+            {
+              "t": 510888,
+              "kind": "clcw",
+              "detail": "N(R) 13 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 535888,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 14 \u00b7 FARM 128"
+            },
+            {
+              "t": 535888,
+              "kind": "commit",
+              "detail": "Komut 19"
+            },
+            {
+              "t": 538128,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 635368,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            }
+          ],
+          "peak": 1,
+          "configured_hold_ticks": 0,
+          "blocked_full_count": 0,
+          "first_blocked_full": null,
+          "admission_results": [
+            {
+              "sequence": 255,
+              "ingress_us": 611,
+              "frame_sha256": "afde3d2ab98e803e23f51ee908209b0d3e8b5101e895c1768db26a4564202ccd",
+              "collected_us": 8768,
+              "farm_result": 14,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 0,
+              "ingress_us": 8768,
+              "frame_sha256": "f4af108edc723469148457821f5b82e5458926ea26df11d5c579773211096eda",
+              "collected_us": 59082,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 1,
+              "ingress_us": 10925,
+              "frame_sha256": "9203be67108fa146d908a1222fd505d2f771b5aa1f96358fa7623220a1926269",
+              "collected_us": 69479,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 2,
+              "ingress_us": 19082,
+              "frame_sha256": "d5bef90d02d2e398f282e62c7d83a0f6e2e6fe519e21493339f74001d7b0bd79",
+              "collected_us": 116793,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 3,
+              "ingress_us": 69479,
+              "frame_sha256": "5f33ef50cf457e06cd6a3d06c35ec7b27bc89b1c6ddc66089be3aaf72ef25751",
+              "collected_us": 167190,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 4,
+              "ingress_us": 73636,
+              "frame_sha256": "ab75e8a4e2dc64a5612d02dfc3353fa2bd8de84db551a852a17333ca45dbc185",
+              "collected_us": 187587,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 5,
+              "ingress_us": 81793,
+              "frame_sha256": "16eef67d957dcbb20cbe621fbf54d54613800f2998003a1556b7d807f584bdf1",
+              "collected_us": 234827,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 6,
+              "ingress_us": 132190,
+              "frame_sha256": "ca262cac037000dc9ea3437cc0017d8edd2574e64d276f02b5b0016c48b57bb2",
+              "collected_us": 285393,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 7,
+              "ingress_us": 177587,
+              "frame_sha256": "ddc127d3cbb82bbfab8c62b2586cbc9802409ccdc43740fad60f19530133e4ed",
+              "collected_us": 330540,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 8,
+              "ingress_us": 258236,
+              "frame_sha256": "1517a16c1bc871a4a78c01629faae483f41e490bf4a978ad98d03db3e409fdd3",
+              "collected_us": 375937,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 9,
+              "ingress_us": 260393,
+              "frame_sha256": "45cc845250e43fa766b9bda14adaf6226642648632b7f5e794758f6df9c25648",
+              "collected_us": 387771,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 10,
+              "ingress_us": 295540,
+              "frame_sha256": "1999e3fbf9a4378a113fe2da6a972e1a8e7e7be56bac67344317538d0afd4a36",
+              "collected_us": 434168,
+              "farm_result": 248,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 11,
+              "ingress_us": 340937,
+              "frame_sha256": "d7be1a3b6170a68631d300c8c4a487fff68f61fa477144b862a750162b16d751",
+              "collected_us": 481408,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 12,
+              "ingress_us": 382771,
+              "frame_sha256": "8afe5e145c925dc82806e49c98c401fd4e62c798e54ad5f32be73a91342fb0ab",
+              "collected_us": 508648,
+              "farm_result": 142,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 13,
+              "ingress_us": 394168,
+              "frame_sha256": "0cc75cd813629542739da001de72dcc9727be8ca4c1d1cdb70ef7a057c7fba41",
+              "collected_us": 535888,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            }
+          ],
+          "summary_sha256": "05ea8003b7f681c4df8d93dd0400c4e589786f96b8ed25073cb7568e930e9c13",
+          "trace_sha256": "69f7d5837a01e410bde40cc7d89dd13495bf34d9d947d14c18c7aaef79a15c40",
+          "p95_source_to_sink_virtual_us": 373958,
+          "max_source_to_sink_virtual_us": 380476,
+          "sink": 24,
+          "frames": 15,
+          "retries": 0,
+          "clcw_wait": 0,
+          "clcw_retry": 0,
+          "elapsed_us": 635368,
+          "time_quantum_bound_us": 5000,
+          "min_host_ingress_gap_virtual_us": 2157
+        }
+      ],
+      "max": 635368,
+      "focus": 119033,
+      "configured_hold_ticks": 0,
+      "events_differ": true,
+      "source_sha256": "ef753dc01d75826eab58ad70ebd5a4620bfd3572200e72f057398b6b6863edb2",
+      "corresponding_frame_two_slots": null,
+      "comparison": "\u00c4\u00b0lk farkl\u00c4\u00b1 olay zamana i\u00c5\u0178aretlendi."
+    },
+    "deferred": {
+      "runs": [
+        {
+          "capacity": 1,
+          "events": [
+            {
+              "t": 8768,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 0 \u00b7 FARM 14"
+            },
+            {
+              "t": 8768,
+              "kind": "commit",
+              "detail": "Komut 9"
+            },
+            {
+              "t": 59082,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 1 \u00b7 FARM 256"
+            },
+            {
+              "t": 59082,
+              "kind": "commit",
+              "detail": "Komut 4"
+            },
+            {
+              "t": 61322,
+              "kind": "clcw",
+              "detail": "N(R) 1 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 69479,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 2 \u00b7 FARM 64"
+            },
+            {
+              "t": 69479,
+              "kind": "commit",
+              "detail": "Komut 0"
+            },
+            {
+              "t": 71719,
+              "kind": "clcw",
+              "detail": "N(R) 2 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 116793,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 3 \u00b7 FARM 256"
+            },
+            {
+              "t": 116793,
+              "kind": "commit",
+              "detail": "Komut 7"
+            },
+            {
+              "t": 119033,
+              "kind": "clcw",
+              "detail": "N(R) 3 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 167190,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 4 \u00b7 FARM 256"
+            },
+            {
+              "t": 167190,
+              "kind": "commit",
+              "detail": "Komut 10"
+            },
+            {
+              "t": 169430,
+              "kind": "clcw",
+              "detail": "N(R) 4 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 187587,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 5 \u00b7 FARM 128"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 2"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 11"
+            },
+            {
+              "t": 189827,
+              "kind": "clcw",
+              "detail": "N(R) 5 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 234827,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 6 \u00b7 FARM 256"
+            },
+            {
+              "t": 234827,
+              "kind": "commit",
+              "detail": "Komut 6"
+            },
+            {
+              "t": 237067,
+              "kind": "clcw",
+              "detail": "N(R) 6 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 285393,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 7 \u00b7 FARM 256"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 1"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 3"
+            },
+            {
+              "t": 287633,
+              "kind": "clcw",
+              "detail": "N(R) 7 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 330540,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 8 \u00b7 FARM 256"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 5"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 8"
+            },
+            {
+              "t": 332780,
+              "kind": "clcw",
+              "detail": "N(R) 8 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 375937,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 9 \u00b7 FARM 256"
+            },
+            {
+              "t": 375937,
+              "kind": "commit",
+              "detail": "Komut 15"
+            },
+            {
+              "t": 378177,
+              "kind": "clcw",
+              "detail": "N(R) 9 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 387771,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 10 \u00b7 FARM 64"
+            },
+            {
+              "t": 387771,
+              "kind": "commit",
+              "detail": "Komut 21"
+            },
+            {
+              "t": 390011,
+              "kind": "clcw",
+              "detail": "N(R) 10 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 434168,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 11 \u00b7 FARM 248"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 18"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 14"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 16"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 12"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 17"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 23"
+            },
+            {
+              "t": 436408,
+              "kind": "clcw",
+              "detail": "N(R) 11 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 481408,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 12 \u00b7 FARM 256"
+            },
+            {
+              "t": 481408,
+              "kind": "commit",
+              "detail": "Komut 13"
+            },
+            {
+              "t": 483648,
+              "kind": "clcw",
+              "detail": "N(R) 12 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 508648,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 13 \u00b7 FARM 142"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 20"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 22"
+            },
+            {
+              "t": 510888,
+              "kind": "clcw",
+              "detail": "N(R) 13 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 535888,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 14 \u00b7 FARM 128"
+            },
+            {
+              "t": 535888,
+              "kind": "commit",
+              "detail": "Komut 19"
+            },
+            {
+              "t": 538128,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 635368,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            }
+          ],
+          "peak": 1,
+          "configured_hold_ticks": 0,
+          "blocked_full_count": 0,
+          "first_blocked_full": null,
+          "admission_results": [
+            {
+              "sequence": 255,
+              "ingress_us": 611,
+              "frame_sha256": "afde3d2ab98e803e23f51ee908209b0d3e8b5101e895c1768db26a4564202ccd",
+              "collected_us": 8768,
+              "farm_result": 14,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 0,
+              "ingress_us": 8768,
+              "frame_sha256": "f4af108edc723469148457821f5b82e5458926ea26df11d5c579773211096eda",
+              "collected_us": 59082,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 1,
+              "ingress_us": 10925,
+              "frame_sha256": "9203be67108fa146d908a1222fd505d2f771b5aa1f96358fa7623220a1926269",
+              "collected_us": 69479,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 2,
+              "ingress_us": 19082,
+              "frame_sha256": "d5bef90d02d2e398f282e62c7d83a0f6e2e6fe519e21493339f74001d7b0bd79",
+              "collected_us": 116793,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 3,
+              "ingress_us": 69479,
+              "frame_sha256": "5f33ef50cf457e06cd6a3d06c35ec7b27bc89b1c6ddc66089be3aaf72ef25751",
+              "collected_us": 167190,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 4,
+              "ingress_us": 73636,
+              "frame_sha256": "ab75e8a4e2dc64a5612d02dfc3353fa2bd8de84db551a852a17333ca45dbc185",
+              "collected_us": 187587,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 5,
+              "ingress_us": 81793,
+              "frame_sha256": "16eef67d957dcbb20cbe621fbf54d54613800f2998003a1556b7d807f584bdf1",
+              "collected_us": 234827,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 6,
+              "ingress_us": 127190,
+              "frame_sha256": "ca262cac037000dc9ea3437cc0017d8edd2574e64d276f02b5b0016c48b57bb2",
+              "collected_us": 285393,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 7,
+              "ingress_us": 177587,
+              "frame_sha256": "ddc127d3cbb82bbfab8c62b2586cbc9802409ccdc43740fad60f19530133e4ed",
+              "collected_us": 330540,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 8,
+              "ingress_us": 258236,
+              "frame_sha256": "1517a16c1bc871a4a78c01629faae483f41e490bf4a978ad98d03db3e409fdd3",
+              "collected_us": 375937,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 9,
+              "ingress_us": 260393,
+              "frame_sha256": "45cc845250e43fa766b9bda14adaf6226642648632b7f5e794758f6df9c25648",
+              "collected_us": 387771,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 10,
+              "ingress_us": 295540,
+              "frame_sha256": "1999e3fbf9a4378a113fe2da6a972e1a8e7e7be56bac67344317538d0afd4a36",
+              "collected_us": 434168,
+              "farm_result": 248,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 11,
+              "ingress_us": 340937,
+              "frame_sha256": "d7be1a3b6170a68631d300c8c4a487fff68f61fa477144b862a750162b16d751",
+              "collected_us": 481408,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 12,
+              "ingress_us": 382771,
+              "frame_sha256": "8afe5e145c925dc82806e49c98c401fd4e62c798e54ad5f32be73a91342fb0ab",
+              "collected_us": 508648,
+              "farm_result": 142,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 13,
+              "ingress_us": 394168,
+              "frame_sha256": "0cc75cd813629542739da001de72dcc9727be8ca4c1d1cdb70ef7a057c7fba41",
+              "collected_us": 535888,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            }
+          ],
+          "summary_sha256": "eb44feeafe9685a3e39866616c9eab61bf75b50a9e9ac17232b28b521cd02e2d",
+          "trace_sha256": "09553ca663eefd6b369bc84283afab6e2f44f40a48e630a28adcbe411a83175f",
+          "p95_source_to_sink_virtual_us": 373958,
+          "max_source_to_sink_virtual_us": 380476,
+          "sink": 24,
+          "frames": 15,
+          "retries": 0,
+          "clcw_wait": 0,
+          "clcw_retry": 0,
+          "elapsed_us": 635368,
+          "time_quantum_bound_us": 5000,
+          "min_host_ingress_gap_virtual_us": 2157
+        },
+        {
+          "capacity": 2,
+          "events": [
+            {
+              "t": 8768,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 0 \u00b7 FARM 14"
+            },
+            {
+              "t": 8768,
+              "kind": "commit",
+              "detail": "Komut 9"
+            },
+            {
+              "t": 59082,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 1 \u00b7 FARM 256"
+            },
+            {
+              "t": 59082,
+              "kind": "commit",
+              "detail": "Komut 4"
+            },
+            {
+              "t": 61322,
+              "kind": "clcw",
+              "detail": "N(R) 1 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 69479,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 2 \u00b7 FARM 64"
+            },
+            {
+              "t": 69479,
+              "kind": "commit",
+              "detail": "Komut 0"
+            },
+            {
+              "t": 71719,
+              "kind": "clcw",
+              "detail": "N(R) 2 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 116793,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 3 \u00b7 FARM 256"
+            },
+            {
+              "t": 116793,
+              "kind": "commit",
+              "detail": "Komut 7"
+            },
+            {
+              "t": 124033,
+              "kind": "clcw",
+              "detail": "N(R) 3 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 167190,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 4 \u00b7 FARM 256"
+            },
+            {
+              "t": 167190,
+              "kind": "commit",
+              "detail": "Komut 10"
+            },
+            {
+              "t": 174430,
+              "kind": "clcw",
+              "detail": "N(R) 4 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 187587,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 5 \u00b7 FARM 128"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 2"
+            },
+            {
+              "t": 187587,
+              "kind": "commit",
+              "detail": "Komut 11"
+            },
+            {
+              "t": 189827,
+              "kind": "clcw",
+              "detail": "N(R) 5 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 234827,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 6 \u00b7 FARM 256"
+            },
+            {
+              "t": 234827,
+              "kind": "commit",
+              "detail": "Komut 6"
+            },
+            {
+              "t": 237067,
+              "kind": "clcw",
+              "detail": "N(R) 6 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 285393,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 7 \u00b7 FARM 256"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 1"
+            },
+            {
+              "t": 285393,
+              "kind": "commit",
+              "detail": "Komut 3"
+            },
+            {
+              "t": 287633,
+              "kind": "clcw",
+              "detail": "N(R) 7 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 330540,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 8 \u00b7 FARM 256"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 5"
+            },
+            {
+              "t": 330540,
+              "kind": "commit",
+              "detail": "Komut 8"
+            },
+            {
+              "t": 332780,
+              "kind": "clcw",
+              "detail": "N(R) 8 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 375937,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 9 \u00b7 FARM 256"
+            },
+            {
+              "t": 375937,
+              "kind": "commit",
+              "detail": "Komut 15"
+            },
+            {
+              "t": 378177,
+              "kind": "clcw",
+              "detail": "N(R) 9 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 387771,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 10 \u00b7 FARM 64"
+            },
+            {
+              "t": 387771,
+              "kind": "commit",
+              "detail": "Komut 21"
+            },
+            {
+              "t": 395011,
+              "kind": "clcw",
+              "detail": "N(R) 10 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 434168,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 11 \u00b7 FARM 248"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 18"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 14"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 16"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 12"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 17"
+            },
+            {
+              "t": 434168,
+              "kind": "commit",
+              "detail": "Komut 23"
+            },
+            {
+              "t": 436408,
+              "kind": "clcw",
+              "detail": "N(R) 11 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 481408,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 12 \u00b7 FARM 256"
+            },
+            {
+              "t": 481408,
+              "kind": "commit",
+              "detail": "Komut 13"
+            },
+            {
+              "t": 483648,
+              "kind": "clcw",
+              "detail": "N(R) 12 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 508648,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 13 \u00b7 FARM 142"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 20"
+            },
+            {
+              "t": 508648,
+              "kind": "commit",
+              "detail": "Komut 22"
+            },
+            {
+              "t": 510888,
+              "kind": "clcw",
+              "detail": "N(R) 13 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 535888,
+              "kind": "accept",
+              "detail": "Doluluk 1 \u00b7 V(R) 14 \u00b7 FARM 128"
+            },
+            {
+              "t": 535888,
+              "kind": "commit",
+              "detail": "Komut 19"
+            },
+            {
+              "t": 538128,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            },
+            {
+              "t": 635368,
+              "kind": "clcw",
+              "detail": "N(R) 14 \u00c2\u00b7 WAIT 0 \u00c2\u00b7 RETRANSMIT 0"
+            }
+          ],
+          "peak": 1,
+          "configured_hold_ticks": 0,
+          "blocked_full_count": 0,
+          "first_blocked_full": null,
+          "admission_results": [
+            {
+              "sequence": 255,
+              "ingress_us": 611,
+              "frame_sha256": "afde3d2ab98e803e23f51ee908209b0d3e8b5101e895c1768db26a4564202ccd",
+              "collected_us": 8768,
+              "farm_result": 14,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 0,
+              "ingress_us": 8768,
+              "frame_sha256": "f4af108edc723469148457821f5b82e5458926ea26df11d5c579773211096eda",
+              "collected_us": 59082,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 1,
+              "ingress_us": 10925,
+              "frame_sha256": "9203be67108fa146d908a1222fd505d2f771b5aa1f96358fa7623220a1926269",
+              "collected_us": 69479,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 2,
+              "ingress_us": 19082,
+              "frame_sha256": "d5bef90d02d2e398f282e62c7d83a0f6e2e6fe519e21493339f74001d7b0bd79",
+              "collected_us": 116793,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 3,
+              "ingress_us": 69479,
+              "frame_sha256": "5f33ef50cf457e06cd6a3d06c35ec7b27bc89b1c6ddc66089be3aaf72ef25751",
+              "collected_us": 167190,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 4,
+              "ingress_us": 73636,
+              "frame_sha256": "ab75e8a4e2dc64a5612d02dfc3353fa2bd8de84db551a852a17333ca45dbc185",
+              "collected_us": 187587,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 5,
+              "ingress_us": 81793,
+              "frame_sha256": "16eef67d957dcbb20cbe621fbf54d54613800f2998003a1556b7d807f584bdf1",
+              "collected_us": 234827,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 6,
+              "ingress_us": 132190,
+              "frame_sha256": "ca262cac037000dc9ea3437cc0017d8edd2574e64d276f02b5b0016c48b57bb2",
+              "collected_us": 285393,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 7,
+              "ingress_us": 182587,
+              "frame_sha256": "ddc127d3cbb82bbfab8c62b2586cbc9802409ccdc43740fad60f19530133e4ed",
+              "collected_us": 330540,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 8,
+              "ingress_us": 258236,
+              "frame_sha256": "1517a16c1bc871a4a78c01629faae483f41e490bf4a978ad98d03db3e409fdd3",
+              "collected_us": 375937,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 9,
+              "ingress_us": 260393,
+              "frame_sha256": "45cc845250e43fa766b9bda14adaf6226642648632b7f5e794758f6df9c25648",
+              "collected_us": 387771,
+              "farm_result": 64,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 10,
+              "ingress_us": 295540,
+              "frame_sha256": "1999e3fbf9a4378a113fe2da6a972e1a8e7e7be56bac67344317538d0afd4a36",
+              "collected_us": 434168,
+              "farm_result": 248,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 11,
+              "ingress_us": 340937,
+              "frame_sha256": "d7be1a3b6170a68631d300c8c4a487fff68f61fa477144b862a750162b16d751",
+              "collected_us": 481408,
+              "farm_result": 256,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 12,
+              "ingress_us": 382771,
+              "frame_sha256": "8afe5e145c925dc82806e49c98c401fd4e62c798e54ad5f32be73a91342fb0ab",
+              "collected_us": 508648,
+              "farm_result": 142,
+              "flags": 0,
+              "owned": 1
+            },
+            {
+              "sequence": 13,
+              "ingress_us": 399168,
+              "frame_sha256": "0cc75cd813629542739da001de72dcc9727be8ca4c1d1cdb70ef7a057c7fba41",
+              "collected_us": 535888,
+              "farm_result": 128,
+              "flags": 0,
+              "owned": 1
+            }
+          ],
+          "summary_sha256": "a5ba848ca1018fe476e50c701fc651d36e267ffcdb89d21676eb125594ad4443",
+          "trace_sha256": "f4d96b4db6f7e77bc0dc065c92bbc90aeafe7fdecb975955eaf7dde3b8d549b2",
+          "p95_source_to_sink_virtual_us": 373958,
+          "max_source_to_sink_virtual_us": 380476,
+          "sink": 24,
+          "frames": 15,
+          "retries": 0,
+          "clcw_wait": 0,
+          "clcw_retry": 0,
+          "elapsed_us": 635368,
+          "time_quantum_bound_us": 5000,
+          "min_host_ingress_gap_virtual_us": 2157
+        }
+      ],
+      "max": 635368,
+      "focus": 119033,
+      "configured_hold_ticks": 0,
+      "events_differ": true,
+      "source_sha256": "ef753dc01d75826eab58ad70ebd5a4620bfd3572200e72f057398b6b6863edb2",
+      "corresponding_frame_two_slots": null,
+      "comparison": "\u00c4\u00b0lk farkl\u00c4\u00b1 olay zamana i\u00c5\u0178aretlendi."
+    }
+  }
+}
